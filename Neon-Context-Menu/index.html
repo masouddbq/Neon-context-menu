@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Neon Glass Context Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main id="app">
+      <header class="page-header">
+        <h1>Neon Glass Context menu</h1>
+        <p>برای باز شدن روی صفحه راست‌کلیک کنید</p>
+      </header>
+
+      <section class="controls">
+        <p>رنگ‌های دلخواه خودتان را انتخاب کنید!</p>
+        <div class="sliders">
+          <label class="slider">
+            <span>Hue</span>
+            <input id="hue" type="range" min="0" max="360" value="140">
+          </label>
+          <label class="slider">
+            <span>Accent</span>
+            <input id="accent" type="range" min="0" max="100" value="65">
+          </label>
+        </div>
+      </section>
+    </main>
+
+    <!-- Context menu -->
+    <div id="menu" class="menu" aria-hidden="true" role="menu">
+      <div class="menu__aura"></div>
+      <div class="menu__panel">
+        <div class="menu__search">
+          <svg viewBox="0 0 24 24" class="i i-search" aria-hidden="true"><path d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <input type="text" placeholder="جستجو یا یک دستور بنویسید" aria-label="search">
+        </div>
+
+        <div class="menu__group">
+          <div class="menu__group-title">پیشنهادها</div>
+          <ul class="menu__list">
+            <li class="menu__item" role="menuitem" tabindex="0">
+              <span class="menu__icon"> 
+                <svg viewBox="0 0 24 24" class="i"><path d="M8 2v3M16 2v3M3 9h18M5 7h14v13H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="menu__label">تقویم</span>
+            </li>
+            <li class="menu__item" role="menuitem" tabindex="0">
+              <span class="menu__icon">
+                <svg viewBox="0 0 24 24" class="i"><path d="M5 19h14M8 15h8M10 3h4l1 8H9l1-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="menu__label">ماشین حساب</span>
+            </li>
+            <li class="menu__item" role="menuitem" tabindex="0">
+              <span class="menu__icon">
+                <svg viewBox="0 0 24 24" class="i"><path d="M4 4h16v12H5.17L4 17.17V4zm4 14h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="menu__label">پیام‌ها</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu__divider"></div>
+
+        <div class="menu__group">
+          <div class="menu__group-title">تنظیمات</div>
+          <ul class="menu__list">
+            <li class="menu__item" role="menuitem" tabindex="0">
+              <span class="menu__icon">
+                <svg viewBox="0 0 24 24" class="i"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm-7 9a7 7 0 0 1 14 0H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="menu__label">پروفایل</span>
+            </li>
+            <li class="menu__item" role="menuitem" tabindex="0">
+              <span class="menu__icon">
+                <svg viewBox="0 0 24 24" class="i"><path d="M3 7h18v10H3zM7 3h10v4H7zM7 17h10v4H7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="menu__label">صورتحساب</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
